@@ -8,6 +8,8 @@
 
 ## SwiftScholar Key
 
+在 [SwiftScholar 文枢学术（www.swiftscholar.net）](https://www.swiftscholar.net) 登录后可获取 `SWIFTSCHOLAR_API_KEY`。
+
 支持两种方式（推荐第一种）：
 
 1) 本地文件（不会进 git）：
