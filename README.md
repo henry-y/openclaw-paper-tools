@@ -7,7 +7,7 @@
 这是一个「论文工作流自动化」的小工具，帮你把“发现论文 → 筛选 → 推送 → 一键精读”串起来：
 
 - 🧠 **HF Daily Papers**：自动抓取 Hugging Face Papers 热榜，按 *Generation* / *Efficient* 分类输出
-- 🚀 **SwiftScholar Submitter**：看到好论文，一句话提交到 SwiftScholar（aipaper.cc）生成 AI 精读
+- 🚀 **SwiftScholar Submitter**：看到好论文，一句话提交到 [SwiftScholar 文枢学术](https://www.swiftscholar.net)生成 AI 精读
 - ⏰ **08:00 定时推送（macOS LaunchAgent）**：每天早上把论文列表直接发到 Telegram
 - 🧩 **可对话定制**：附带可上手 prompt，直接跟你自己的 OpenClaw 聊着聊着就把 skill “长”出来（按你的口味改关键词、改推送渠道、改格式）
 
@@ -117,3 +117,9 @@ python3 submitter.py 2602.13515
 更多技术细节在 docs：
 
 - [docs/README.md](docs/README.md)
+
+---
+
+## 扩展：本地 PDF / 原图抓取与官方 Agent Skills
+
+如果想在论文发现与提交之外，把论文 PDF 与高清原图抓取、Zotero 入库、多篇对比精读也做成 OpenClaw / Claude Code 原生 Skill，可以参考官方开源的 [psychoscales/swiftscholar](https://github.com/psychoscales/swiftscholar)（[文枢学术官网](https://www.psychoscales.com/zh/swiftscholar)）。
